@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 100%;
+            background-color: aliceblue;
+            display: flex;
+            gap: 20px;
+        }
+        .container .item {
+            padding: 40px;
+        }
+        .container .item:first-child {
+            background-color: rgb(228, 31, 31);
+        }
+        .container .item:nth-child(2) {
+            background-color: rgb(133, 3, 209);
+        }
+        .container .item:nth-child(5) {
+            background-color: rgb(27, 133, 0);
+        }
+        .container .item:last-child {
+            background-color: rgb(186, 228, 0);
+        }
+        .container .item:nth-child(5):hover {
+            background-color: rgb(27, 133, 0);
+            font-size: 44px;
+        }
+        .container .item:hover {
+            background-color: rgb(99, 0, 13);
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item-1">1</div>
+        <div class="item item-2">2</div>
+        <div class="item item-3">3</div>
+        <div class="item item-4">4</div>
+        <div class="item item-5">5</div>
+        <div class="item item-6">6</div>
+    </div>
+</body>
+</html>     
